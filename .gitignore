@@ -1,0 +1,8 @@
+__pycache__/
+venv/
+docs/
+gpt4all/
+hf_cache/
+*.env
+gpt4all-installer-win64.exe
+mistral-7b-instruct-v0.1.Q4_K_M.gguf
